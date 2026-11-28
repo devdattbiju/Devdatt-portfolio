@@ -18,26 +18,45 @@ main > .project-section { height: auto; min-height: 0; }
 .project-section .project-copy p { font-size: 16px; }
 .project-section .project-copy p:last-child { margin-bottom: 0; }
 
-.contact-links {
+.site-footer {
+  flex-wrap: wrap;
+}
+.site-footer .contact-links {
+  flex-basis: 100%;
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 24px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
 }
-.next-section .contact-button {
-  --action: #b8221d;
-  --action-ink: #fff;
-  width: auto;
-  min-height: 44px;
-  padding: 0 14px;
-  gap: 8px;
-  background: var(--action);
-  color: var(--action-ink);
-  border: 1px solid var(--action-ink);
-  font-size: 14px;
-  text-decoration: none;
+.contact-links a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  background: #b8221d;
+  color: #fff;
 }
-.next-section .contact-button span { font-size: 16px; }
-.next-section .contact-button:disabled { cursor: default; }
-.next-section .contact-button:disabled:hover { transform: none; }
-.next-section .contact-button[href]:hover { background: #faf9f6; color: #191919; }
+.contact-links a::after {
+  content: none;
+}
+.contact-links a:is(:hover, :focus-visible) {
+  background: #faf9f6;
+  color: #9f1d19;
+  outline-color: #faf9f6;
+}
+.contact-mark {
+  width: 21px;
+  height: 21px;
+  background: currentColor;
+  mask: var(--contact-mark) center / contain no-repeat;
+}
+@media (forced-colors: active) {
+  .contact-mark {
+    forced-color-adjust: none;
+    background: LinkText;
+  }
+}
