@@ -36,37 +36,17 @@
       }
     }
 
+    .hero .hero-portrait {
+      display: block;
+      flex: none;
+      width: clamp(52px, 13vw, 144px);
+      height: auto;
+      margin-left: auto;
+      margin-right: 5%;
+    }
+
     #about .about-grid {
       grid-template-columns: minmax(0, 1fr);
-    }
-
-    #about .about-title {
-      margin: 0;
-    }
-
-    #about .about-portrait {
-      max-width: min(100%, 72vw, 320px);
-      height: auto;
-    }
-
-    @media (min-width: 900px) {
-      #about .about-grid {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      }
-
-      #about .about-title,
-      #about .about-portrait {
-        align-self: center;
-      }
-
-      #about .about-portrait {
-        max-width: min(100%, 360px);
-      }
-
-      #about .about-story,
-      #about .skills {
-        grid-column: 1 / -1;
-      }
     }
 
     .project-section .wrap {
@@ -105,7 +85,7 @@
   <section class="hero hero--word" data-enter aria-labelledby="hero-h">
     <div class="wrap hero-inner">
       <div class="hero-topline"><span>VLSI student / Aspiring chip designer</span><span class="hero-edition">Portfolio — 2026</span></div>
-      <h1 id="hero-h" data-enter-whole>Devdatt<span class="name-line">Biju<span class="name-period">.</span><svg class="hero-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M43 0h14v33L80 10l10 10-23 23h33v14H67l23 23-10 10-23-23v33H43V67L20 90 10 80l23-23H0V43h33L10 20l10-10 23 23Z" fill="currentColor"/></svg></span></h1>
+      <h1 id="hero-h" data-enter-whole>Devdatt<span class="name-line">Biju<span class="name-period">.</span><img class="hero-portrait" src="devdatt-portrait.webp" width="900" height="1200" alt="" data-source="client" data-subject="Devdatt Biju" decoding="async"></span></h1>
       <div class="hero-foot">
         <p>I’m learning how the smallest circuits<br class="desktop-break"> shape the things we use every day.</p>
         <div class="hero-actions"><a class="btn btn--primary" href="Devdatt-Biju-Resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a><a class="work-link" href="#work">See my work <span aria-hidden="true">↓</span></a></div>
@@ -116,9 +96,8 @@
   <section class="section about-section" id="about" aria-labelledby="about-h">
     <div class="wrap">
       <div class="section-top"><span class="eyebrow">01 / A little about me</span><span>First semester, first steps.</span></div>
+      <h2 id="about-h" class="about-title">A future in <span>chip design.</span></h2>
       <div class="about-grid">
-        <h2 id="about-h" class="about-title">A future in <span>chip design.</span></h2>
-        <img class="about-portrait" src="devdatt-portrait.webp" width="900" height="1200" alt="Portrait of Devdatt Biju" data-source="client" data-subject="Devdatt Biju" loading="lazy" decoding="async">
         <div class="about-story" data-moment="word-highlight"><p class="mo-wh__text">I’m Devdatt, a VLSI student at LPU. I want to understand how chips work, and learn to <strong>design them.</strong></p><p class="about-small">I started my B.Tech in 2026 and expect to graduate in 2030. Right now, I’m building my programming foundations and learning through our ESP32 project.</p></div>
         <div class="skills"><h3>My programming toolkit</h3><div class="skill-row"><span class="skill-symbol">C</span><span>C</span><span>Intermediate</span></div><div class="skill-row"><span class="skill-symbol">C++</span><span>C++</span><span>Intermediate</span></div><div class="skill-row"><span class="skill-symbol">Py</span><span>Python</span><span>Intermediate</span></div><div class="education-note"><span>Education</span><strong>B.Tech · VLSI</strong><span>Lovely Professional University<br>2026–2030 · Expected graduation 2030</span></div></div>
       </div>
