@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="system.css"><link rel="stylesheet" href="motion.css">
-  <link rel="stylesheet" href="word-highlight.css"><link rel="stylesheet" href="style.css?v=about-portrait">
+  <link rel="stylesheet" href="word-highlight.css"><link rel="stylesheet" href="style.css?v=projects-layout">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('devdatt-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
 <body>
@@ -25,7 +25,7 @@
   <div class="wrap nav-inner">
     <a class="skip-link" href="#top">Skip to content</a>
     <a class="identity" href="#top" aria-label="Devdatt Biju, home">d<span class="identity-dot">.</span>b</a>
-    <nav aria-label="Main navigation" id="main-nav"><a href="#about">About</a><a href="#work">Work</a><a href="#next">What’s next</a></nav>
+    <nav aria-label="Main navigation" id="main-nav"><a href="#about">About</a><a href="#work">Projects</a><a href="#next">What’s next</a></nav>
     <div class="nav-tools"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z"/></svg><span id="theme-label">Dark mode</span></button><button class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" type="button"><span></span><span></span></button></div>
   </div>
 </header>
@@ -54,10 +54,17 @@
   </section>
   <section class="section project-section" id="work" aria-labelledby="work-h">
     <div class="wrap">
-      <div class="project-heading"><h2 id="work-h">ESP32 oscilloscope</h2></div>
-      <div class="project-copy">
-        <p>An oscilloscope plots voltage over time. The trace lets you see a signal’s shape and measure things like its amplitude and frequency.</p>
-        <p>George and I are building one around the ESP32. The project is in progress.</p>
+      <div class="project-heading"><h2 id="work-h">Projects</h2></div>
+      <div class="project-list">
+        <article class="project-copy">
+          <h3>ESP32 oscilloscope</h3>
+          <p>An oscilloscope plots voltage over time. The trace lets you see a signal’s shape and measure its amplitude and frequency.</p>
+          <p>George and I are building one around the ESP32. The project is in progress.</p>
+        </article>
+        <article class="project-copy">
+          <h3>Vehicle anti-theft alarm and delayed ignition cutoff</h3>
+          <p>I used Proteus to simulate a vehicle anti-theft circuit. The simulation shows the alarm activating first, followed by a timed cutoff in the simulated ignition circuit.</p>
+        </article>
       </div>
     </div>
   </section>
