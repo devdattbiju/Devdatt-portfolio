@@ -18,6 +18,24 @@
   <link rel="stylesheet" href="system.css"><link rel="stylesheet" href="motion.css">
   <link rel="stylesheet" href="word-highlight.css"><link rel="stylesheet" href="style.css?v=projects-layout">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('devdatt-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <style>
+    html {
+      scrollbar-color: #d52620 #f6e7e6;
+      scrollbar-gutter: stable;
+    }
+
+    html[data-theme="dark"] {
+      scrollbar-color: #e94a43 #282323;
+    }
+
+    @media (min-width: 900px) {
+      main > .project-section {
+        display: grid;
+        align-items: center;
+        min-height: min(76svh, 760px);
+      }
+    }
+  </style>
 </head>
 <body>
 <!-- service portfolio; client palette red/white/black; Schibsted Grotesk; word hero adapted to a personal name; word-highlight moment in about. No client portrait provided. -->
