@@ -47,18 +47,23 @@
       min-height: inherit;
     }
 
+    .hero #hero-h {
+      display: grid;
+      justify-items: center;
+      gap: clamp(12px, 2vw, 24px);
+      font-size: clamp(68px, 11vw, 156px);
+      text-align: center;
+    }
+
+    .hero .name-line {
+      margin: 0;
+    }
+
     .hero .hero-portrait {
       display: block;
-      flex: none;
-      width: clamp(108px, 34vw, 300px);
-      max-width: 42%;
+      width: clamp(136px, min(39vw, 25svh), 260px);
+      max-width: 100%;
       height: auto;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      object-position: center 35%;
-      margin-left: auto;
-      border: 1px solid #ffffff55;
-      border-radius: 8px;
     }
 
     #about .about-grid {
@@ -101,7 +106,11 @@
   <section class="hero hero--word" data-enter aria-labelledby="hero-h">
     <div class="wrap hero-inner">
       <div class="hero-topline"><span>VLSI student / Aspiring chip designer</span><span class="hero-edition">Portfolio — 2026</span></div>
-      <h1 id="hero-h" data-enter-whole>Devdatt<span class="name-line">Biju<span class="name-period">.</span><img class="hero-portrait" src="devdatt-portrait.webp" width="900" height="1200" alt="" data-source="client" data-subject="Devdatt Biju" decoding="async"></span></h1>
+      <h1 id="hero-h" data-enter-whole>
+        <span>Devdatt</span>
+        <img class="hero-portrait" src="devdatt-portrait.webp" width="900" height="1200" alt="" data-source="client" data-subject="Devdatt Biju" decoding="async">
+        <span class="name-line">Biju<span class="name-period">.</span></span>
+      </h1>
       <div class="hero-foot">
         <p>I’m learning how the smallest circuits<br class="desktop-break"> shape the things we use every day.</p>
         <div class="hero-actions"><a class="btn btn--primary" href="Devdatt-Biju-Resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a><a class="work-link" href="#work">See my work <span aria-hidden="true">↓</span></a></div>
