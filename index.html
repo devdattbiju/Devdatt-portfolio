@@ -36,13 +36,29 @@
       }
     }
 
+    .hero.hero--word {
+      height: auto;
+      min-height: max(100svh, 780px);
+      max-height: none;
+    }
+
+    .hero .hero-inner {
+      height: auto;
+      min-height: inherit;
+    }
+
     .hero .hero-portrait {
       display: block;
       flex: none;
-      width: clamp(52px, 13vw, 144px);
+      width: clamp(108px, 34vw, 300px);
+      max-width: 42%;
       height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 35%;
       margin-left: auto;
-      margin-right: 5%;
+      border: 1px solid #ffffff55;
+      border-radius: 8px;
     }
 
     #about .about-grid {
