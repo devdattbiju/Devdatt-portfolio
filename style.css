@@ -60,3 +60,32 @@ main > .project-section { height: auto; min-height: 0; }
     background: LinkText;
   }
 }
+
+main > .about-section {
+  height: auto;
+}
+.about-grid {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .75fr) minmax(0, 1fr);
+  gap: clamp(24px, 3vw, 48px);
+}
+.about-portrait {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  background: #e8e6e3;
+}
+@media (max-width: 1000px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .75fr);
+  }
+  .about-grid .skills {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 680px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
