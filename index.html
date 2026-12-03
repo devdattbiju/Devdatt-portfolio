@@ -40,9 +40,33 @@
       grid-template-columns: minmax(0, 1fr);
     }
 
-    #about .about-grid > * {
-      grid-column: 1;
-      grid-row: auto;
+    #about .about-title {
+      margin: 0;
+    }
+
+    #about .about-portrait {
+      max-width: min(100%, 72vw, 320px);
+      height: auto;
+    }
+
+    @media (min-width: 900px) {
+      #about .about-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      }
+
+      #about .about-title,
+      #about .about-portrait {
+        align-self: center;
+      }
+
+      #about .about-portrait {
+        max-width: min(100%, 360px);
+      }
+
+      #about .about-story,
+      #about .skills {
+        grid-column: 1 / -1;
+      }
     }
 
     .project-section .wrap {
@@ -92,10 +116,10 @@
   <section class="section about-section" id="about" aria-labelledby="about-h">
     <div class="wrap">
       <div class="section-top"><span class="eyebrow">01 / A little about me</span><span>First semester, first steps.</span></div>
-      <h2 id="about-h" class="about-title">A future in <span>chip design.</span></h2>
       <div class="about-grid">
-        <div class="about-story" data-moment="word-highlight"><p class="mo-wh__text">I’m Devdatt, a VLSI student at LPU. I want to understand how chips work, and learn to <strong>design them.</strong></p><p class="about-small">I started my B.Tech in 2026 and expect to graduate in 2030. Right now, I’m building my programming foundations and learning through our ESP32 project.</p></div>
+        <h2 id="about-h" class="about-title">A future in <span>chip design.</span></h2>
         <img class="about-portrait" src="devdatt-portrait.webp" width="900" height="1200" alt="Portrait of Devdatt Biju" data-source="client" data-subject="Devdatt Biju" loading="lazy" decoding="async">
+        <div class="about-story" data-moment="word-highlight"><p class="mo-wh__text">I’m Devdatt, a VLSI student at LPU. I want to understand how chips work, and learn to <strong>design them.</strong></p><p class="about-small">I started my B.Tech in 2026 and expect to graduate in 2030. Right now, I’m building my programming foundations and learning through our ESP32 project.</p></div>
         <div class="skills"><h3>My programming toolkit</h3><div class="skill-row"><span class="skill-symbol">C</span><span>C</span><span>Intermediate</span></div><div class="skill-row"><span class="skill-symbol">C++</span><span>C++</span><span>Intermediate</span></div><div class="skill-row"><span class="skill-symbol">Py</span><span>Python</span><span>Intermediate</span></div><div class="education-note"><span>Education</span><strong>B.Tech · VLSI</strong><span>Lovely Professional University<br>2026–2030 · Expected graduation 2030</span></div></div>
       </div>
     </div>
