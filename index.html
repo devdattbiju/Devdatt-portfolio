@@ -45,25 +45,23 @@
     .hero .hero-inner {
       height: auto;
       min-height: inherit;
+      container-type: inline-size;
     }
 
     .hero #hero-h {
-      display: grid;
-      justify-items: center;
-      gap: clamp(12px, 2vw, 24px);
-      font-size: clamp(68px, 11vw, 156px);
-      text-align: center;
-    }
-
-    .hero .name-line {
-      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 0.22em;
+      font-size: min(15.5cqi, 210px);
+      line-height: 1;
+      white-space: nowrap;
     }
 
     .hero .hero-portrait {
       display: block;
-      width: clamp(136px, min(39vw, 25svh), 260px);
-      max-width: 100%;
-      height: auto;
+      flex: none;
+      width: auto;
+      height: 1em;
     }
 
     #about .about-grid {
@@ -107,9 +105,8 @@
     <div class="wrap hero-inner">
       <div class="hero-topline"><span>VLSI student / Aspiring chip designer</span><span class="hero-edition">Portfolio — 2026</span></div>
       <h1 id="hero-h" data-enter-whole>
-        <span>Devdatt</span>
+        <span>Devdatt Biju<span class="name-period">.</span></span>
         <img class="hero-portrait" src="devdatt-portrait.webp" width="900" height="1200" alt="" data-source="client" data-subject="Devdatt Biju" decoding="async">
-        <span class="name-line">Biju<span class="name-period">.</span></span>
       </h1>
       <div class="hero-foot">
         <p>I’m learning how the smallest circuits<br class="desktop-break"> shape the things we use every day.</p>
